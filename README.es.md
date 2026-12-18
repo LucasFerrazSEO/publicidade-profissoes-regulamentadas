@@ -561,6 +561,7 @@ pull request, y falla si los CSV o los README están desactualizados.
 
 Otros repositorios abiertos del mismo autor:
 
+- [publicidade-setores-regulados](https://github.com/LucasFerrazSEO/publicidade-setores-regulados): la lista hermana para los sectores regulados (ANVISA, CONAR, bebidas alcohólicas, tabaco, apuestas, CVM, Banco Central, SUSEP y ANS), con los mismos temas y la misma tabla.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): directorios brasileños para SEO local y citas NAP, con los registros oficiales de los consejos profesionales.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): plantillas de JSON-LD para empresas de servicios brasileñas: clínicas, derecho, contabilidad, inmobiliarias y más.
 - [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): categorías del Perfil de Empresa de Google en inglés, portugués y español.
