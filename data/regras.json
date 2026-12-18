@@ -1,0 +1,1355 @@
+{
+  "checked": "2026-12-18",
+  "topics": {
+    "testimonials": {"en": "Testimonials", "pt": "Depoimentos", "es": "Testimonios"},
+    "before_after": {"en": "Before and after", "pt": "Antes e depois", "es": "Antes y después"},
+    "prices": {"en": "Prices and promotions", "pt": "Preço e promoção", "es": "Precio y promociones"},
+    "guarantee": {"en": "Promise of results", "pt": "Promessa de resultado", "es": "Promesa de resultados"},
+    "paid_ads": {"en": "Paid ads and social media", "pt": "Anúncio pago e redes", "es": "Anuncios pagos y redes"},
+    "reviews": {"en": "Online reviews", "pt": "Avaliações online", "es": "Reseñas en línea"},
+    "content": {"en": "Website and content", "pt": "Site e conteúdo", "es": "Sitio y contenido"},
+    "registration": {"en": "Registration number", "pt": "Número de registro", "es": "Número de registro"}
+  },
+  "councils": [
+    {
+      "id": "oab",
+      "acronym": "OAB",
+      "name": "Ordem dos Advogados do Brasil",
+      "profession": {"en": "Lawyers", "pt": "Advocacia", "es": "Abogacía"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-advogados/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Provimento CFOAB 205/2021",
+          "url": "https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021",
+          "scope": {
+            "en": "advertising and information in law practice, published on 21 July 2021 and in force 30 days later, replacing Provimento 94/2000. The OAB announced a revision in December 2025, with no new text published when checked.",
+            "pt": "publicidade e informação da advocacia, publicado em 21/07/2021 e em vigor 30 dias depois, no lugar do Provimento 94/2000. A OAB anunciou uma revisão em dezembro de 2025, sem texto novo publicado na data da conferência.",
+            "es": "publicidad e información de la abogacía, publicado el 21/07/2021 y vigente 30 días después, en lugar del Provimento 94/2000. La OAB anunció una revisión en diciembre de 2025, sin texto nuevo publicado en la fecha de la verificación."
+          }
+        },
+        {
+          "title": "Código de Ética e Disciplina (Resolução CFOAB 02/2015), arts. 39 a 47-A",
+          "url": "https://www.oab.org.br/leisnormas/legislacao/resolucoes/02-2015",
+          "scope": {
+            "en": "chapter on professional advertising of the OAB code of ethics, applied together with the Provimento.",
+            "pt": "capítulo da publicidade profissional do código de ética da OAB, aplicado junto com o Provimento.",
+            "es": "capítulo de la publicidad profesional del código de ética de la OAB, aplicado junto con el Provimento."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "forbidden",
+          "ref": "Prov. 205/2021 arts. 4º §2º, 5º §3º e 6º; CED art. 42 IV",
+          "note": {
+            "en": "The word testimonial is not in the norm, but it forbids mentioning concrete cases, results obtained and client lists, which is what a client testimonial usually contains.",
+            "pt": "A palavra depoimento não aparece na norma, mas ela veda mencionar casos concretos, resultados obtidos e listas de clientes, que é o que um depoimento de cliente costuma trazer.",
+            "es": "La palabra testimonio no aparece en la norma, pero prohíbe mencionar casos concretos, resultados obtenidos y listas de clientes, que es lo que suele traer un testimonio de cliente."
+          }
+        },
+        "before_after": {
+          "status": "forbidden",
+          "ref": "Prov. 205/2021 arts. 4º §2º, 5º §3º e 6º",
+          "note": {
+            "en": "Not a law topic as such. The equivalent, showing the result of a case or a court decision obtained, is forbidden.",
+            "pt": "Não é tema da advocacia em si. O equivalente, mostrar o resultado de um caso ou uma decisão obtida, é vedado.",
+            "es": "No es un tema de la abogacía en sí. El equivalente, mostrar el resultado de un caso o una decisión obtenida, está prohibido."
+          }
+        },
+        "prices": {
+          "status": "forbidden",
+          "ref": "Prov. 205/2021 art. 3º I; CED art. 39",
+          "note": {
+            "en": "No direct or indirect reference to fees, payment terms, free services, discounts or price cuts as a way to attract clients.",
+            "pt": "Nenhuma referência, direta ou indireta, a honorários, forma de pagamento, gratuidade, descontos ou redução de preço como forma de captar clientes.",
+            "es": "Ninguna referencia, directa o indirecta, a honorarios, forma de pago, gratuidad, descuentos o rebajas como forma de captar clientes."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Prov. 205/2021 arts. 3º II e IV e 6º",
+          "note": {
+            "en": "Promising results is forbidden, as are persuasive expressions, self-praise and comparison with other lawyers.",
+            "pt": "Prometer resultado é vedado, assim como expressões persuasivas, autoengrandecimento e comparação com outros advogados.",
+            "es": "Prometer resultados está prohibido, igual que las expresiones persuasivas, el autoelogio y la comparación con otros abogados."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Prov. 205/2021 arts. 4º e 5º e Anexo Único",
+          "note": {
+            "en": "Paid ads are allowed without mercantilization. The annex allows buying keywords such as Google Ads when the ad answers a search started by the potential client and the keywords are ethical, and allows boosting social posts that do not offer legal services. Ostensive ads on video platforms and paying to appear in rankings or awards are forbidden.",
+            "pt": "Anúncio pago é permitido sem mercantilização. O anexo permite comprar palavra-chave, como no Google Ads, quando o anúncio responde a uma busca iniciada pelo potencial cliente e as palavras são éticas, e permite impulsionar post que não ofereça serviço jurídico. Anúncio ostensivo em plataforma de vídeo e pagar para aparecer em ranking ou prêmio são vedados.",
+            "es": "El anuncio pago está permitido sin mercantilización. El anexo permite comprar palabras clave, como en Google Ads, cuando el anuncio responde a una búsqueda iniciada por el potencial cliente y las palabras son éticas, y permite impulsar publicaciones que no ofrezcan servicios jurídicos. El anuncio ostensivo en plataformas de video y pagar para aparecer en rankings o premios están prohibidos."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Neither the Provimento nor the code mention online reviews. The closest rules are the bans on attracting clients, mentioning results and publishing client lists (CED art. 42 IV). That link is this list's reading, not text of the norm.",
+            "pt": "Nem o Provimento nem o código falam de avaliações online. As regras mais próximas são as vedações de captação, de menção a resultado e de lista de clientes (CED art. 42 IV). Essa ligação é leitura desta lista, não texto da norma.",
+            "es": "Ni el Provimento ni el código hablan de reseñas en línea. Las reglas más cercanas son las prohibiciones de captación, de mención de resultados y de listas de clientes (CED art. 42 IV). Esa relación es lectura de esta lista, no texto de la norma."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Prov. 205/2021 arts. 2º II e V, 3º §1º e 4º; CED arts. 40 V, 41 e 46",
+          "note": {
+            "en": "Legal content marketing is named in the norm and allowed when it is technical, informative and sober, without inciting litigation or hiring. Articles in the press or online may not carry address or phone; e-mail, website and social profiles may appear as information.",
+            "pt": "O marketing de conteúdo jurídico está previsto na norma e é permitido quando técnico, informativo e sóbrio, sem incitar o litígio ou a contratação. Artigo na imprensa ou na internet não leva endereço nem telefone; e-mail, site e redes podem aparecer como informação.",
+            "es": "El marketing de contenidos jurídicos está previsto en la norma y se permite cuando es técnico, informativo y sobrio, sin incitar al litigio ni a la contratación. Un artículo en la prensa o en internet no lleva dirección ni teléfono; el e-mail, el sitio y las redes pueden aparecer como información."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "CED art. 44; Prov. 205/2021 arts. 3º III e 4º §1º",
+          "note": {
+            "en": "Advertising carries the lawyer's or firm's name and the OAB registration number. Specialties only with a certified title or recognized specialization, and every title must be true and verifiable.",
+            "pt": "A publicidade traz o nome do advogado ou da sociedade e o número de inscrição na OAB. Especialidade só com título certificado ou notória especialização, e todo título precisa ser verdadeiro e comprovável.",
+            "es": "La publicidad lleva el nombre del abogado o de la sociedad y el número de inscripción en la OAB. Especialidad solo con título certificado o notoria especialización, y todo título debe ser verdadero y comprobable."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Search ads on keywords are the paid channel the annex names as allowed. Choose keywords tied to the legal question, never to fees or free consultations.",
+          "pt": "Anúncio de busca por palavra-chave é o canal pago que o anexo cita como permitido. Escolha palavras ligadas à dúvida jurídica, nunca a honorário ou consulta grátis.",
+          "es": "El anuncio de búsqueda por palabra clave es el canal pago que el anexo cita como permitido. Elija palabras ligadas a la duda jurídica, nunca a honorarios o consulta gratis."
+        },
+        {
+          "en": "Practice area pages and articles work as content marketing: explain the right and the procedure, without calls to hire, fees or case results.",
+          "pt": "Páginas de área de atuação e artigos funcionam como marketing de conteúdo: explicar o direito e o procedimento, sem chamada para contratar, honorário ou resultado de caso.",
+          "es": "Las páginas de área de práctica y los artículos funcionan como marketing de contenidos: explicar el derecho y el procedimiento, sin llamado a contratar, honorarios ni resultados de casos."
+        },
+        {
+          "en": "In the Google Business Profile, keep posts sober and without offers. When replying to a review, do not confirm details of the case, because of professional secrecy.",
+          "pt": "No Perfil da Empresa no Google, mantenha as postagens sóbrias e sem oferta. Ao responder uma avaliação, não confirme detalhes do caso, por causa do sigilo profissional.",
+          "es": "En el Perfil de Empresa de Google, mantenga las publicaciones sobrias y sin ofertas. Al responder una reseña, no confirme detalles del caso, por el secreto profesional."
+        },
+        {
+          "en": "Ranking and award sites that charge for a place are forbidden by art. 5º §1º, which also rules them out as a link building tactic.",
+          "pt": "Sites de ranking e prêmio que cobram pela vaga são vedados pelo art. 5º §1º, o que também os tira da lista de táticas de link building.",
+          "es": "Los sitios de rankings y premios que cobran por el lugar están prohibidos por el art. 5º §1º, lo que también los saca de la lista de tácticas de link building."
+        }
+      ]
+    },
+    {
+      "id": "cfm",
+      "acronym": "CFM",
+      "name": "Conselho Federal de Medicina",
+      "profession": {"en": "Physicians", "pt": "Medicina", "es": "Medicina"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-medicos/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Resolução CFM 2.336/2023",
+          "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf",
+          "scope": {
+            "en": "medical advertising, signed on 13 July 2023, published in the DOU on 13 September 2023 and in force 180 days after publication, replacing Resolutions 1.974/2011, 2.126/2015 and 2.133/2015.",
+            "pt": "publicidade e propaganda médicas, assinada em 13/07/2023, publicada no DOU em 13/09/2023 e em vigor 180 dias depois da publicação, no lugar das Resoluções 1.974/2011, 2.126/2015 e 2.133/2015.",
+            "es": "publicidad y propaganda médicas, firmada el 13/07/2023, publicada en el DOU el 13/09/2023 y vigente 180 días después de la publicación, en lugar de las Resoluciones 1.974/2011, 2.126/2015 y 2.133/2015."
+          }
+        },
+        {
+          "title": "Manual de Publicidade Médica (Codame)",
+          "url": "https://publicidademedica.cfm.org.br/",
+          "scope": {
+            "en": "commented resolution and practical guide of the CFM. Art. 2º of the resolution makes the manual binding.",
+            "pt": "resolução comentada e guia prático do CFM. O art. 2º da resolução obriga o médico a seguir o manual.",
+            "es": "resolución comentada y guía práctica del CFM. El art. 2º de la resolución obliga al médico a seguir el manual."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "Res. 2.336/2023 arts. 8º §§3º e 4º e 14 II g; Manual, cap. 7",
+          "note": {
+            "en": "Patient testimonials and reposted patient selfies must be sober, without adjectives that suggest superiority or a promise of results. A reposted patient post counts as the doctor's own publication, and the manual treats reposting praise more than twice a semester as repeated.",
+            "pt": "Depoimentos e autorretratos repostados de pacientes precisam ser sóbrios, sem adjetivos que denotem superioridade ou promessa de resultado. O post de paciente repostado passa a ser publicação do médico, e o manual trata como reiterado repostar elogios mais de duas vezes por semestre.",
+            "es": "Los testimonios y autorretratos de pacientes republicados deben ser sobrios, sin adjetivos que denoten superioridad o promesa de resultados. La publicación de un paciente republicada pasa a ser del médico, y el manual considera reiterado republicar elogios más de dos veces por semestre."
+          }
+        },
+        "before_after": {
+          "status": "conditional",
+          "ref": "Res. 2.336/2023 art. 14 II",
+          "note": {
+            "en": "Allowed only with an educational purpose: text on indications and complications, images that include satisfactory and unsatisfactory outcomes, no patient identification and no editing or enhancement of the images.",
+            "pt": "Permitido só com finalidade educativa: texto sobre indicações e complicações, imagens que incluam evoluções satisfatórias e insatisfatórias, sem identificar o paciente e sem edição ou melhoramento das imagens.",
+            "es": "Permitido solo con finalidad educativa: texto sobre indicaciones y complicaciones, imágenes que incluyan evoluciones satisfactorias e insatisfactorias, sin identificar al paciente y sin edición ni mejora de las imágenes."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "Res. 2.336/2023 arts. 9º VI a VIII e 11 §4º c",
+          "note": {
+            "en": "Consultation fees and payment methods may be published, and discounts may be announced in promotional campaigns, without tied sales or prizes. Announcing free services in a private office is unfair competition.",
+            "pt": "O valor da consulta e as formas de pagamento podem ser divulgados, e descontos podem ser anunciados em campanha promocional, sem venda casada nem premiação. Anunciar serviço gratuito em consultório privado é concorrência desleal.",
+            "es": "El valor de la consulta y las formas de pago pueden divulgarse, y los descuentos pueden anunciarse en campañas promocionales, sin ventas atadas ni premios. Anunciar servicios gratuitos en el consultorio privado es competencia desleal."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Res. 2.336/2023 art. 11 XII",
+          "note": {
+            "en": "Guaranteeing, promising or suggesting good treatment results is forbidden, and so are images that suggest a guaranteed result.",
+            "pt": "Garantir, prometer ou insinuar bons resultados do tratamento é vedado, assim como imagens que induzam à percepção de resultado garantido.",
+            "es": "Garantizar, prometer o insinuar buenos resultados del tratamiento está prohibido, igual que las imágenes que sugieran un resultado garantizado."
+          }
+        },
+        "paid_ads": {
+          "status": "allowed",
+          "ref": "Res. 2.336/2023 arts. 8º e 13 II e III",
+          "note": {
+            "en": "Buying space in any media and advertising on the doctor's own networks to build a client base are allowed, within the content limits of art. 11. The norm does not name Google Ads or Meta Ads.",
+            "pt": "Comprar espaço em qualquer veículo e fazer publicidade nas redes próprias para formar clientela são permitidos, dentro dos limites de conteúdo do art. 11. A norma não cita Google Ads nem Meta Ads pelo nome.",
+            "es": "Comprar espacio en cualquier medio y hacer publicidad en las redes propias para formar clientela están permitidos, dentro de los límites de contenido del art. 11. La norma no menciona Google Ads ni Meta Ads por su nombre."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The resolution does not mention review platforms. The closest rules are those on patient praise and reposts (art. 8º §§3º e 4º).",
+            "pt": "A resolução não fala de plataformas de avaliação. As regras mais próximas são as de elogio e reposte de pacientes (art. 8º §§3º e 4º).",
+            "es": "La resolución no habla de plataformas de reseñas. Las reglas más cercanas son las de elogios y republicaciones de pacientes (art. 8º §§3º e 4º)."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Res. 2.336/2023 arts. 6º, 8º §1º, 10 e 13 III",
+          "note": {
+            "en": "Websites and blogs count as the doctor's own networks, and academic or educational content is allowed, with identification on the main page. Interviews and articles in third-party media may not carry address or phone.",
+            "pt": "Site e blog contam como redes próprias do médico, e o conteúdo acadêmico ou educativo é permitido, com identificação na página principal. Entrevista e artigo em veículo de terceiros não levam endereço nem telefone.",
+            "es": "El sitio y el blog cuentan como redes propias del médico, y el contenido académico o educativo está permitido, con identificación en la página principal. Entrevistas y artículos en medios de terceros no llevan dirección ni teléfono."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "Res. 2.336/2023 arts. 4º, 11 I e 13 §1º",
+          "note": {
+            "en": "Every piece carries the name, the CRM number with the word MÉDICO and, when registered, the specialty followed by the RQE. A doctor with a lato sensu postgraduate course and no RQE writes NÃO ESPECIALISTA after it.",
+            "pt": "Toda peça traz o nome, o CRM com a palavra MÉDICO e, quando registrada, a especialidade seguida do RQE. Médico com pós-graduação lato sensu sem RQE escreve NÃO ESPECIALISTA depois dela.",
+            "es": "Toda pieza lleva el nombre, el CRM con la palabra MÉDICO y, cuando está registrada, la especialidad seguida del RQE. El médico con posgrado lato sensu sin RQE escribe NÃO ESPECIALISTA después de él."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "The word especialista in a title tag, H1 or Business Profile name requires an RQE. Without it, the norm also forbids claiming to treat specific organs or diseases (art. 11 I).",
+          "pt": "A palavra especialista no title, no H1 ou no nome do Perfil da Empresa exige RQE. Sem ele, a norma também veda dizer que trata órgãos ou doenças específicos (art. 11 I).",
+          "es": "La palabra especialista en el title, en el H1 o en el nombre del Perfil de Empresa exige RQE. Sin él, la norma también prohíbe decir que trata órganos o enfermedades específicos (art. 11 I)."
+        },
+        {
+          "en": "Put name, CRM and RQE in the site's footer and on the main page of each profile, which also helps search engines confirm the professional entity.",
+          "pt": "Coloque nome, CRM e RQE no rodapé do site e na página principal de cada perfil, o que também ajuda os buscadores a confirmar a entidade profissional.",
+          "es": "Ponga nombre, CRM y RQE en el pie del sitio y en la página principal de cada perfil, lo que también ayuda a los buscadores a confirmar la entidad profesional."
+        },
+        {
+          "en": "Treatment pages with before and after images need the educational elements of art. 14. Lists such as best doctor or doctor of the year are forbidden (art. 11 XIII).",
+          "pt": "Página de tratamento com antes e depois precisa dos elementos educativos do art. 14. Listas como melhor médico ou médico do ano são vedadas (art. 11 XIII).",
+          "es": "Las páginas de tratamiento con antes y después necesitan los elementos educativos del art. 14. Las listas como mejor médico o médico del año están prohibidas (art. 11 XIII)."
+        }
+      ]
+    },
+    {
+      "id": "cfo",
+      "acronym": "CFO",
+      "name": "Conselho Federal de Odontologia",
+      "profession": {"en": "Dentists", "pt": "Odontologia", "es": "Odontología"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-dentistas/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética Odontológica (Resolução CFO-118/2012), arts. 41 a 49",
+          "url": "https://website.cfo.org.br/wp-content/uploads/2018/03/codigo_etica.pdf",
+          "scope": {
+            "en": "chapter on advertising of the code of ethics, in force since 1 January 2013. The PDF on the CFO site does not include the 2025 changes.",
+            "pt": "capítulo da publicidade do código de ética, em vigor desde 01/01/2013. O PDF no site do CFO não traz as alterações de 2025.",
+            "es": "capítulo de la publicidad del código de ética, vigente desde el 01/01/2013. El PDF del sitio del CFO no incluye los cambios de 2025."
+          }
+        },
+        {
+          "title": "Resolução CFO-196/2019",
+          "url": "https://website.cfo.org.br/wp-content/uploads/2019/01/Resolu%c3%a7%c3%a3o-CFO-196-2019.pdf",
+          "scope": {
+            "en": "allows selfies and images of diagnosis and of the end of treatment, with the patient's informed consent.",
+            "pt": "autoriza selfies e imagens de diagnóstico e de conclusão do tratamento, com consentimento livre e esclarecido do paciente.",
+            "es": "autoriza selfies e imágenes del diagnóstico y de la conclusión del tratamiento, con consentimiento informado del paciente."
+          }
+        },
+        {
+          "title": "Resolução CFO-SEC-271/2025",
+          "url": "https://sistemas.cfo.org.br/visualizar/atos/RESOLU%C3%87%C3%83O/SEC/2025/271",
+          "scope": {
+            "en": "changes to the code after a CADE decision, of 18 June 2025: removed discount cards, online direct mail and group buying sites from the bans of art. 44 XIV and repealed art. 32 XIII.",
+            "pt": "alterações no código depois de uma decisão do CADE, de 18/06/2025: tirou cartão de desconto, mala direta pela internet e sites de compra coletiva das vedações do art. 44 XIV e revogou o art. 32 XIII.",
+            "es": "cambios en el código tras una decisión del CADE, del 18/06/2025: quitó las tarjetas de descuento, el correo directo por internet y los sitios de compra colectiva de las prohibiciones del art. 44 XIV y derogó el art. 32 XIII."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "CEO art. 44 V e VI; Res. 196/2019 art. 2º §1º",
+          "note": {
+            "en": "Testimonials are not named. The code forbids identifying a patient except with informed consent and never for self-promotion, and forbids publishing clinical results in mass media.",
+            "pt": "Depoimento não é citado. O código veda identificar o paciente, salvo com consentimento livre e esclarecido e nunca para autopromoção, e veda divulgar resultado clínico em veículo de comunicação de massa.",
+            "es": "El testimonio no se menciona. El código prohíbe identificar al paciente, salvo con consentimiento informado y nunca para autopromoción, y prohíbe divulgar resultados clínicos en medios de comunicación masiva."
+          }
+        },
+        "before_after": {
+          "status": "conditional",
+          "ref": "CEO art. 44 I e XII; Res. 196/2019 arts. 2º e 3º",
+          "note": {
+            "en": "The code forbids before and after images and expressions. Res. 196/2019 later allowed images of diagnosis and of the end of treatment with informed consent, but not images of the procedure itself. The norms checked do not reconcile the two texts, so ask the regional council (CRO) before using the expression antes e depois.",
+            "pt": "O código veda imagens e expressões de antes e depois. A Res. 196/2019 passou a permitir imagens de diagnóstico e de conclusão do tratamento com consentimento, mas não do procedimento em si. As normas conferidas não conciliam os dois textos; consulte o CRO antes de usar a expressão antes e depois.",
+            "es": "El código prohíbe imágenes y expresiones de antes y después. La Res. 196/2019 pasó a permitir imágenes del diagnóstico y de la conclusión del tratamiento con consentimiento, pero no del procedimiento en sí. Las normas verificadas no concilian los dos textos; consulte al consejo regional (CRO) antes de usar la expresión antes e depois."
+          }
+        },
+        "prices": {
+          "status": "forbidden",
+          "ref": "CEO arts. 20 VIII e X e 44 I e IX",
+          "note": {
+            "en": "Prices, free services and payment terms in advertising remain forbidden, since art. 44 I was not changed in 2025. Res. 271/2025 removed only the bans on discount cards. Raffles, prizes and gift vouchers are still forbidden.",
+            "pt": "Preço, serviço gratuito e modalidade de pagamento na publicidade seguem vedados, porque o art. 44 I não mudou em 2025. A Res. 271/2025 tirou só as vedações de cartão de desconto. Sorteio, premiação e vale-presente continuam vedados.",
+            "es": "El precio, los servicios gratuitos y las formas de pago en la publicidad siguen prohibidos, porque el art. 44 I no cambió en 2025. La Res. 271/2025 quitó solo las prohibiciones de tarjetas de descuento. Sorteos, premios y vales de regalo siguen prohibidos."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Res. 196/2019 art. 2º §1º; CEO art. 44 I, III e VII",
+          "note": {
+            "en": "Promising results is forbidden, along with sensationalism, self-promotion and techniques without scientific evidence.",
+            "pt": "Prometer resultado é vedado, junto com sensacionalismo, autopromoção e técnicas sem comprovação científica.",
+            "es": "Prometer resultados está prohibido, junto con el sensacionalismo, la autopromoción y las técnicas sin comprobación científica."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "CEO arts. 42 e 44 XIV",
+          "note": {
+            "en": "Advertising may run in any media as long as the code is followed. Paid ads and boosting are not named. Active telemarketing, loudspeakers and sign holders in the street are forbidden.",
+            "pt": "A publicidade pode ser feita em qualquer meio, desde que o código seja seguido. Anúncio pago e impulsionamento não são citados. Telemarketing ativo, caixa de som e plaqueteiro são vedados.",
+            "es": "La publicidad puede hacerse en cualquier medio, siempre que se cumpla el código. Los anuncios pagos y el impulso de publicaciones no se mencionan. El telemarketing activo, los altavoces y los portadores de carteles están prohibidos."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code and Res. 196/2019 do not mention online reviews. Identifying a patient only with consent (art. 44 VI) is the closest rule, in this list's reading.",
+            "pt": "O código e a Res. 196/2019 não falam de avaliações online. Identificar paciente só com consentimento (art. 44 VI) é a regra mais próxima, na leitura desta lista.",
+            "es": "El código y la Res. 196/2019 no hablan de reseñas en línea. Identificar al paciente solo con consentimiento (art. 44 VI) es la regla más cercana, según la lectura de esta lista."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "CEO arts. 42, 43, 44 V e 47",
+          "note": {
+            "en": "Allowed with identification. Appearances in the media must only inform the public, without consultation, diagnosis or clinical results, and interviews and talks do not announce address, e-mail or phone.",
+            "pt": "Permitido com identificação. A participação na mídia deve só esclarecer a coletividade, sem consulta, diagnóstico ou resultado clínico, e entrevista ou palestra não anuncia endereço, e-mail nem telefone.",
+            "es": "Permitido con identificación. La participación en los medios debe solo informar al público, sin consulta, diagnóstico ni resultados clínicos, y las entrevistas o charlas no anuncian dirección, e-mail ni teléfono."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "CEO arts. 43 e 44 II; Res. 196/2019 art. 4º",
+          "note": {
+            "en": "Name, registration number and the profession in every piece. Specialties only when registered with the council, and a clinic may list a specialty only if it has a registered specialist.",
+            "pt": "Nome, número de inscrição e a profissão em toda peça. Especialidade só quando registrada no conselho, e a clínica só cita especialidade se tiver profissional inscrito nela.",
+            "es": "Nombre, número de inscripción y la profesión en toda pieza. Especialidad solo cuando está registrada en el consejo, y la clínica solo menciona una especialidad si tiene un profesional inscrito en ella."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Pages for implants, orthodontics and other specialties need a dentist registered in that specialty on the team.",
+          "pt": "Página de implante, ortodontia e outras especialidades precisa de um dentista inscrito naquela especialidade na equipe.",
+          "es": "Las páginas de implantes, ortodoncia y otras especialidades necesitan en el equipo un dentista inscrito en esa especialidad."
+        },
+        {
+          "en": "Keep prices and the word promoção out of title tags, meta descriptions, ads and Business Profile posts.",
+          "pt": "Deixe preço e a palavra promoção fora do title, da meta description, dos anúncios e das postagens do Perfil da Empresa.",
+          "es": "Deje el precio y la palabra promoção fuera del title, de la meta description, de los anuncios y de las publicaciones del Perfil de Empresa."
+        },
+        {
+          "en": "The CFO set up a group in 2025 to revise the advertising chapter (Decisão CFO 05/2025). Check the norm again before a campaign.",
+          "pt": "O CFO criou em 2025 um grupo para revisar o capítulo de publicidade (Decisão CFO 05/2025). Confira a norma de novo antes de uma campanha.",
+          "es": "El CFO creó en 2025 un grupo para revisar el capítulo de publicidad (Decisão CFO 05/2025). Vuelva a verificar la norma antes de una campaña."
+        }
+      ]
+    },
+    {
+      "id": "cfp",
+      "acronym": "CFP",
+      "name": "Conselho Federal de Psicologia",
+      "profession": {"en": "Psychologists", "pt": "Psicologia", "es": "Psicología"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-psicologos/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética Profissional do Psicólogo (Resolução CFP 010/2005)",
+          "url": "https://site.cfp.org.br/wp-content/uploads/2012/07/codigo-de-etica-psicologia-1.pdf",
+          "scope": {
+            "en": "code of ethics in force since 27 August 2005. Art. 20 covers advertising.",
+            "pt": "código de ética em vigor desde 27/08/2005. O art. 20 trata da publicidade.",
+            "es": "código de ética vigente desde el 27/08/2005. El art. 20 trata de la publicidad."
+          }
+        },
+        {
+          "title": "Nota Técnica CFP 1/2022",
+          "url": "https://site.cfp.org.br/wp-content/uploads/2022/06/SEI_CFP-0612475-Nota-Tecnica.pdf",
+          "scope": {
+            "en": "official guidance on the professional use of social media and advertising, of 21 June 2022. It is a technical note, not a resolution.",
+            "pt": "orientação oficial sobre uso profissional das redes sociais e publicidade, de 21/06/2022. É nota técnica, não resolução.",
+            "es": "orientación oficial sobre el uso profesional de las redes sociales y la publicidad, del 21/06/2022. Es una nota técnica, no una resolución."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "Nota Técnica 1/2022; CEPP arts. 2º q e 9º",
+          "note": {
+            "en": "The technical note says psychologists do not use testimonials or photos of the people they treat. With express written consent it is allowed but not recommended. The code forbids presenting results in a way that exposes people.",
+            "pt": "A nota técnica diz que a psicóloga não usa depoimentos nem fotos de pessoas atendidas. Com consentimento expresso por escrito é permitido, mas não recomendado. O código veda apresentar resultados de forma a expor pessoas.",
+            "es": "La nota técnica dice que el psicólogo no usa testimonios ni fotos de las personas atendidas. Con consentimiento expreso por escrito está permitido, pero no recomendado. El código prohíbe presentar resultados de forma que exponga a las personas."
+          }
+        },
+        "before_after": {
+          "status": "forbidden",
+          "ref": "CEPP arts. 2º q, 9º e 20 e",
+          "note": {
+            "en": "Not named as such. Exposing the person treated and predicting results are forbidden, which covers before and after content.",
+            "pt": "Não é citado com esse nome. Expor a pessoa atendida e prever resultado são vedados, o que alcança o conteúdo de antes e depois.",
+            "es": "No se menciona con ese nombre. Exponer a la persona atendida y prever resultados están prohibidos, lo que alcanza el contenido de antes y después."
+          }
+        },
+        "prices": {
+          "status": "forbidden",
+          "ref": "CEPP art. 20 d; Nota Técnica 1/2022",
+          "note": {
+            "en": "The price may not be used as advertising. The technical note also rules out social price, discounts, promotional packages, coupons and raffles. Agreements with institutions may be published.",
+            "pt": "O preço não pode ser usado como propaganda. A nota técnica também afasta preço social, desconto, pacote promocional, cupom e sorteio. Convênio com instituição pode ser divulgado.",
+            "es": "El precio no puede usarse como propaganda. La nota técnica también descarta el precio social, los descuentos, los paquetes promocionales, los cupones y los sorteos. Los convenios con instituciones pueden divulgarse."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "CEPP art. 20 e e h",
+          "note": {
+            "en": "No firm prediction of results and no sensationalist advertising.",
+            "pt": "Nada de previsão taxativa de resultado nem de divulgação sensacionalista.",
+            "es": "Nada de previsión taxativa de resultados ni de divulgación sensacionalista."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "CEPP art. 20; Nota Técnica 1/2022",
+          "note": {
+            "en": "Advertising by any means is allowed within art. 20. Paid boosting is not named. When a marketing company runs the profile, the psychologist remains responsible for it.",
+            "pt": "A publicidade por qualquer meio é permitida dentro do art. 20. O impulsionamento pago não é citado. Quando uma empresa de marketing cuida do perfil, a responsabilidade continua da psicóloga.",
+            "es": "La publicidad por cualquier medio está permitida dentro del art. 20. El impulso pago no se menciona. Cuando una empresa de marketing gestiona el perfil, la responsabilidad sigue siendo del psicólogo."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Reviews posted by third parties on platforms are not addressed. Republishing them on the site or in posts works as a testimonial, which the technical note discourages, in this list's reading.",
+            "pt": "Avaliações publicadas por terceiros em plataformas não são tratadas. Republicá-las no site ou em posts funciona como depoimento, que a nota técnica desaconselha, na leitura desta lista.",
+            "es": "Las reseñas publicadas por terceros en plataformas no se tratan. Republicarlas en el sitio o en publicaciones funciona como testimonio, que la nota técnica desaconseja, según la lectura de esta lista."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "CEPP arts. 18, 19 e 20 c",
+          "note": {
+            "en": "Content that spreads knowledge about the profession is encouraged, with only recognized techniques. Psychological tests and techniques exclusive to the profession may not be disclosed to lay people.",
+            "pt": "Conteúdo que difunde conhecimento sobre a profissão é incentivado, só com técnicas reconhecidas. Instrumentos e técnicas privativos da profissão não podem ser divulgados a leigos.",
+            "es": "El contenido que difunde conocimiento sobre la profesión se incentiva, solo con técnicas reconocidas. Los instrumentos y técnicas exclusivos de la profesión no pueden divulgarse a legos."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "CEPP art. 20 a e b; Nota Técnica 1/2022",
+          "note": {
+            "en": "Full name, the CRP and its number in every advertisement, and only titles the psychologist holds. A nickname or logo is allowed when tied to these data.",
+            "pt": "Nome completo, o CRP e o número de registro em toda divulgação, e só títulos que a psicóloga possua. Apelido ou logomarca são permitidos quando ligados a esses dados.",
+            "es": "Nombre completo, el CRP y el número de registro en toda divulgación, y solo los títulos que el psicólogo posea. El apodo o el logotipo se permiten cuando están ligados a esos datos."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Keep expressions such as atendimento com desconto, valor acessível and pacote out of titles, ads and Business Profile posts.",
+          "pt": "Deixe expressões como atendimento com desconto, valor acessível e pacote fora de títulos, anúncios e postagens do Perfil da Empresa.",
+          "es": "Deje expresiones como atendimento com desconto, valor acessível y pacote fuera de títulos, anuncios y publicaciones del Perfil de Empresa."
+        },
+        {
+          "en": "Pages by approach or demand (CBT, anxiety, couples) work as information. Avoid promises such as overcoming anxiety in a set number of sessions.",
+          "pt": "Páginas por abordagem ou demanda (TCC, ansiedade, casal) funcionam como informação. Evite promessas como superar a ansiedade em um número certo de sessões.",
+          "es": "Las páginas por enfoque o demanda (TCC, ansiedad, pareja) funcionan como información. Evite promesas como superar la ansiedad en un número fijo de sesiones."
+        },
+        {
+          "en": "Show full name and CRP on every page and profile, the same way in all of them, which also keeps the professional entity consistent for search engines.",
+          "pt": "Mostre nome completo e CRP em todas as páginas e perfis, do mesmo jeito em todos, o que também mantém a entidade profissional consistente para os buscadores.",
+          "es": "Muestre el nombre completo y el CRP en todas las páginas y perfiles, de la misma forma en todos, lo que también mantiene la entidad profesional consistente para los buscadores."
+        }
+      ]
+    },
+    {
+      "id": "cfn",
+      "acronym": "CFN",
+      "name": "Conselho Federal de Nutricionistas",
+      "profession": {"en": "Nutritionists", "pt": "Nutrição", "es": "Nutrición"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-nutricionistas/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética e de Conduta do Nutricionista (Resolução CFN 599/2018)",
+          "url": "https://cfn.org.br/wp-content/uploads/resolucoes/Res_599_2018.html",
+          "scope": {
+            "en": "code of ethics in force on the check date. Chapter IV, arts. 53 to 58, covers media and social networks.",
+            "pt": "código de ética em vigor na data da conferência. O capítulo IV, arts. 53 a 58, trata dos meios de comunicação e das redes sociais.",
+            "es": "código de ética vigente en la fecha de la verificación. El capítulo IV, arts. 53 a 58, trata de los medios de comunicación y las redes sociales."
+          }
+        },
+        {
+          "title": "Resolução CFN 856/2026 (novo código, ainda sem vigência)",
+          "url": "https://sisnormas.cfn.org.br/viewPage.html?id=856",
+          "scope": {
+            "en": "new code published in the DOU on 28 April 2026, which repeals Res. 599/2018. Res. CFN 858/2026 postponed its entry into force to 23 January 2027, and the text may still change after the public consultation.",
+            "pt": "código novo publicado no DOU em 28/04/2026, que revoga a Res. 599/2018. A Res. CFN 858/2026 adiou a vigência para 23/01/2027, e o texto ainda pode mudar depois da consulta pública.",
+            "es": "código nuevo publicado en el DOU el 28/04/2026, que deroga la Res. 599/2018. La Res. CFN 858/2026 aplazó su vigencia al 23/01/2027, y el texto todavía puede cambiar tras la consulta pública."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "Res. 599/2018 arts. 54 e 58",
+          "note": {
+            "en": "Testimonials are not named. Research data may be published with written authorization of the people studied, and body images that attribute results are forbidden even with authorization.",
+            "pt": "Depoimento não é citado. Dados de pesquisa podem ser divulgados com autorização por escrito dos pesquisados, e imagem corporal que atribua resultado é vedada mesmo com autorização.",
+            "es": "El testimonio no se menciona. Los datos de investigación pueden divulgarse con autorización escrita de los participantes, y las imágenes corporales que atribuyan resultados están prohibidas aun con autorización."
+          }
+        },
+        "before_after": {
+          "status": "forbidden",
+          "ref": "Res. 599/2018 art. 58",
+          "note": {
+            "en": "Publishing body images of oneself or others that attribute results to products, techniques or protocols is forbidden, even with written authorization. The exception is scientific events and publications. The new code keeps the ban and extends it to exams, charts and AI-generated images (Res. 856/2026 art. 69).",
+            "pt": "Divulgar imagem corporal de si ou de terceiros atribuindo resultado a produto, técnica ou protocolo é vedado, mesmo com autorização por escrito. A exceção são eventos e publicações científicas. O código novo mantém a vedação e a estende a exames, gráficos e imagens geradas por IA (Res. 856/2026 art. 69).",
+            "es": "Divulgar imágenes corporales propias o de terceros que atribuyan resultados a productos, técnicas o protocolos está prohibido, aun con autorización escrita. La excepción son los eventos y publicaciones científicas. El código nuevo mantiene la prohibición y la extiende a exámenes, gráficos e imágenes generadas por IA (Res. 856/2026 art. 69)."
+          }
+        },
+        "prices": {
+          "status": "forbidden",
+          "ref": "Res. 599/2018 art. 57",
+          "note": {
+            "en": "Using fees, promotions and raffles as advertising is forbidden. From 23 January 2027, the new code allows publishing prices without misleading terms and keeps offers, promotions and raffles forbidden (Res. 856/2026 art. 68).",
+            "pt": "Usar o valor dos honorários, promoções e sorteios como publicidade é vedado. A partir de 23/01/2027, o código novo permite divulgar preço sem termos que iludam e mantém vedadas ofertas, promoções e sorteios (Res. 856/2026 art. 68).",
+            "es": "Usar el valor de los honorarios, promociones y sorteos como publicidad está prohibido. A partir del 23/01/2027, el código nuevo permite divulgar precios sin términos engañosos y mantiene prohibidas las ofertas, promociones y sorteos (Res. 856/2026 art. 68)."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Res. 599/2018 arts. 55 e 56",
+          "note": {
+            "en": "Misleading or sensationalist messages and claims of exclusivity or guaranteed results are forbidden. Specific guidance must say that results may not be the same for everyone.",
+            "pt": "Mensagem enganosa ou sensacionalista e alegação de exclusividade ou de garantia de resultado são vedadas. Orientação específica precisa informar que os resultados podem não ocorrer da mesma forma para todos.",
+            "es": "Los mensajes engañosos o sensacionalistas y la alegación de exclusividad o de resultados garantizados están prohibidos. Una orientación específica debe informar que los resultados pueden no ser iguales para todos."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Res. 599/2018 arts. 53 a 58 e 60",
+          "note": {
+            "en": "Social networks, apps and digital media are covered by the chapter, with the professional fully responsible for the information. Paid boosting is not named. Associating one's image to promote brands of food, supplements or equipment is forbidden.",
+            "pt": "Redes sociais, aplicativos e mídias digitais estão no capítulo, com o profissional integralmente responsável pela informação. Impulsionamento pago não é citado. Associar a própria imagem para divulgar marca de alimento, suplemento ou equipamento é vedado.",
+            "es": "Las redes sociales, las aplicaciones y los medios digitales están en el capítulo, con el profesional plenamente responsable de la información. El impulso pago no se menciona. Asociar la propia imagen para promocionar marcas de alimentos, suplementos o equipos está prohibido."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Neither the code in force nor the new code mention online reviews.",
+            "pt": "Nem o código em vigor nem o código novo falam de avaliações online.",
+            "es": "Ni el código vigente ni el código nuevo hablan de reseñas en línea."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Res. 599/2018 arts. 54 e 55",
+          "note": {
+            "en": "Qualifications, techniques, protocols and the benefits of food may be published. The main goal must be health promotion and food education, with technical and scientific support.",
+            "pt": "Qualificação, técnicas, protocolos e benefícios da alimentação podem ser divulgados. O objetivo principal precisa ser a promoção da saúde e a educação alimentar, com respaldo técnico e científico.",
+            "es": "La calificación, las técnicas, los protocolos y los beneficios de la alimentación pueden divulgarse. El objetivo principal debe ser la promoción de la salud y la educación alimentaria, con respaldo técnico y científico."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "Res. 599/2018 art. 21; Res. 856/2026 art. 24",
+          "note": {
+            "en": "The code in force requires name, profession and CRN number in professional practice. The new code names physical and virtual media explicitly.",
+            "pt": "O código em vigor exige nome, profissão e número do CRN no exercício profissional. O código novo cita expressamente os meios físicos e virtuais.",
+            "es": "El código vigente exige nombre, profesión y número del CRN en el ejercicio profesional. El código nuevo menciona expresamente los medios físicos y virtuales."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Results pages and before and after galleries are out for nutritionists, under the code in force and under the new one. Explain the method and the follow-up instead.",
+          "pt": "Página de resultados e galeria de antes e depois ficam de fora para nutricionista, no código em vigor e no novo. Explique o método e o acompanhamento no lugar delas.",
+          "es": "Las páginas de resultados y las galerías de antes y después quedan fuera para los nutricionistas, con el código vigente y con el nuevo. Explique el método y el seguimiento en su lugar."
+        },
+        {
+          "en": "Recipes and content that show product brands need care: promoting brands is forbidden, and using packaging in food education requires more than one brand (art. 59).",
+          "pt": "Receitas e conteúdos que mostram marca de produto pedem cuidado: divulgar marca é vedado, e usar embalagem em educação alimentar exige mais de uma marca (art. 59).",
+          "es": "Las recetas y los contenidos que muestran marcas de productos requieren cuidado: promocionar marcas está prohibido, y usar envases en educación alimentaria exige más de una marca (art. 59)."
+        },
+        {
+          "en": "Plan a review of the site for 23 January 2027, when the new code is expected to take effect, especially if prices are going to be published.",
+          "pt": "Planeje uma revisão do site para 23/01/2027, quando o código novo deve entrar em vigor, principalmente se a ideia for publicar preço.",
+          "es": "Planifique una revisión del sitio para el 23/01/2027, cuando se espera que entre en vigor el código nuevo, sobre todo si la idea es publicar precios."
+        }
+      ]
+    },
+    {
+      "id": "cfc",
+      "acronym": "CFC",
+      "name": "Conselho Federal de Contabilidade",
+      "profession": {"en": "Accountants", "pt": "Contabilidade", "es": "Contabilidad"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-contadores/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética Profissional do Contador (NBC PG 01)",
+          "url": "https://cfc.org.br/tecnica/codigo-de-etica-profissional/",
+          "scope": {
+            "en": "code of ethics of 7 February 2019, published in the DOU on 14 February 2019 and in force since 1 June 2019, replacing Res. CFC 803/1996. Items 11 to 15 cover the value and advertising of services.",
+            "pt": "código de ética de 07/02/2019, publicado no DOU em 14/02/2019 e em vigor desde 01/06/2019, no lugar da Res. CFC 803/1996. Os itens 11 a 15 tratam do valor e da publicidade dos serviços.",
+            "es": "código de ética del 07/02/2019, publicado en el DOU el 14/02/2019 y vigente desde el 01/06/2019, en lugar de la Res. CFC 803/1996. Los ítems 11 a 15 tratan del valor y la publicidad de los servicios."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "NBC PG 01 item 15",
+          "note": {
+            "en": "Testimonials are not named. The general limits of item 15 apply: no disproportionate claims and no commercial actions that mislead.",
+            "pt": "Depoimento não é citado. Valem os limites gerais do item 15: sem afirmação desproporcional e sem ação comercial que iluda.",
+            "es": "El testimonio no se menciona. Valen los límites generales del ítem 15: sin afirmaciones desproporcionadas ni acciones comerciales que engañen."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Not addressed and not a topic of the profession as such.",
+            "pt": "Não tratado e não é tema da profissão em si.",
+            "es": "No tratado y no es un tema de la profesión en sí."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "NBC PG 01 itens 11 e 15",
+          "note": {
+            "en": "Publishing prices is not addressed. Advertising may not turn the service into a commodity (item 11) nor use commercial actions that mislead (item 15). The ban on vile prices that guides still cite came from Res. 803/1996, repealed in 2019.",
+            "pt": "Divulgar preço não é tratado. A publicidade não pode mercantilizar o serviço (item 11) nem usar ação comercial que iluda (item 15). A vedação de preço aviltado que guias ainda citam vinha da Res. 803/1996, revogada em 2019.",
+            "es": "Divulgar precios no se trata. La publicidad no puede mercantilizar el servicio (ítem 11) ni usar acciones comerciales que engañen (ítem 15). La prohibición de precios viles que algunas guías todavía citan venía de la Res. 803/1996, derogada en 2019."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "NBC PG 01 item 15 a",
+          "note": {
+            "en": "Promises of results are not named. Disproportionate claims about services, qualifications or experience are forbidden.",
+            "pt": "Promessa de resultado não é citada. Afirmação desproporcional sobre serviços, capacitação ou experiência é vedada.",
+            "es": "La promesa de resultados no se menciona. Las afirmaciones desproporcionadas sobre servicios, capacitación o experiencia están prohibidas."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "NBC PG 01 itens 11 a 14",
+          "note": {
+            "en": "Advertising must be informative, moderate and discreet, with technical and scientific character, and the professional keeps the data that support the message. Paid ads and social media are not named. The Consumer Protection Code and the unfair competition rules apply.",
+            "pt": "A publicidade deve ser informativa, moderada e discreta, de natureza técnica e científica, e o profissional guarda os dados que sustentam a mensagem. Anúncio pago e redes não são citados. Valem o Código de Defesa do Consumidor e as regras de concorrência desleal.",
+            "es": "La publicidad debe ser informativa, moderada y discreta, de naturaleza técnica y científica, y el profesional guarda los datos que respaldan el mensaje. Los anuncios pagos y las redes no se mencionan. Valen el Código de Defensa del Consumidor y las reglas de competencia desleal."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code does not address online reviews.",
+            "pt": "O código não trata de avaliações online.",
+            "es": "El código no trata de reseñas en línea."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "NBC PG 01 itens 11 a 13 e 15 b",
+          "note": {
+            "en": "Informative and technical content is within the code. Comparisons that belittle other professionals are forbidden.",
+            "pt": "Conteúdo informativo e técnico está dentro do código. Comparação que deprecie outros profissionais é vedada.",
+            "es": "El contenido informativo y técnico está dentro del código. Las comparaciones que desprecien a otros profesionales están prohibidas."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "NBC PG 01 item 4 r",
+          "note": {
+            "en": "The code asks for the CRC registration number in every advertisement. This item was read in a copy of the published text, not on the CFC page checked, so confirm it there.",
+            "pt": "O código pede o número de registro no CRC em todo anúncio. Este item foi lido em cópia do texto publicado, não na página do CFC conferida; confirme lá.",
+            "es": "El código pide el número de registro en el CRC en todo anuncio. Este ítem se leyó en una copia del texto publicado, no en la página del CFC verificada; confírmelo allí."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "The code leaves room for service pages with prices, as long as the tone is informative and nothing misleads. Avoid superlatives such as the best accounting firm in titles and ads.",
+          "pt": "O código deixa espaço para página de serviço com preço, desde que o tom seja informativo e nada iluda. Evite superlativos como a melhor contabilidade em títulos e anúncios.",
+          "es": "El código deja espacio para páginas de servicio con precio, siempre que el tono sea informativo y nada engañe. Evite superlativos como la mejor contabilidad en títulos y anuncios."
+        },
+        {
+          "en": "Guides that cite vile prices or a ban on attracting clients are based on Res. 803/1996, which is no longer in force.",
+          "pt": "Guias que citam preço aviltado ou vedação de captar clientela se baseiam na Res. 803/1996, que não está mais em vigor.",
+          "es": "Las guías que citan precios viles o la prohibición de captar clientes se basan en la Res. 803/1996, que ya no está vigente."
+        }
+      ]
+    },
+    {
+      "id": "cofeci",
+      "acronym": "COFECI",
+      "name": "Conselho Federal de Corretores de Imóveis",
+      "profession": {"en": "Real estate brokers", "pt": "Corretagem de imóveis", "es": "Corretaje inmobiliario"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-imobiliarias/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética Profissional (Resolução COFECI 326/1992)",
+          "url": "https://intranet.cofeci.gov.br/resolucaovirtual/pdf/livrodigital.pdf",
+          "scope": {
+            "en": "code of ethics of real estate brokers, published in the DOU on 8 July 1992, read in the official COFECI compilation.",
+            "pt": "código de ética dos corretores de imóveis, publicado no DOU em 08/07/1992, lido na compilação oficial do COFECI.",
+            "es": "código de ética de los corredores inmobiliarios, publicado en el DOU el 08/07/1992, leído en la compilación oficial del COFECI."
+          }
+        },
+        {
+          "title": "Resolução COFECI 1.065/2007",
+          "url": "https://intranet.cofeci.gov.br/arquivos/legislacao/resolucao_1065_07_nova.pdf",
+          "scope": {
+            "en": "name and CRECI number in advertising, published in the DOU on 24 October 2007, with art. 2º changed by Res. 1.402/2017.",
+            "pt": "nome e número do CRECI na publicidade, publicada no DOU em 24/10/2007, com o art. 2º alterado pela Res. 1.402/2017.",
+            "es": "nombre y número del CRECI en la publicidad, publicada en el DOU el 24/10/2007, con el art. 2º modificado por la Res. 1.402/2017."
+          }
+        },
+        {
+          "title": "Resolução COFECI 458/1995",
+          "url": "https://intranet.cofeci.gov.br/arquivos/legislacao/resolucao_0458_95_nova.pdf",
+          "scope": {
+            "en": "advertising of properties, with wording given by Res. 1.404/2018: only a broker with a written brokerage contract may advertise the property.",
+            "pt": "anúncio de imóveis, com redação da Res. 1.404/2018: só o corretor com contrato escrito de intermediação pode anunciar o imóvel.",
+            "es": "anuncio de inmuebles, con redacción de la Res. 1.404/2018: solo el corredor con contrato escrito de intermediación puede anunciar el inmueble."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The norms checked do not address testimonials.",
+            "pt": "As normas conferidas não tratam de depoimentos.",
+            "es": "Las normas verificadas no tratan de testimonios."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Not addressed and not a topic of the profession as such.",
+            "pt": "Não tratado e não é tema da profissão em si.",
+            "es": "No tratado y no es un tema de la profesión en sí."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The norms checked do not address publishing commission or prices. Regional fee tables are a matter for each CRECI and were not checked.",
+            "pt": "As normas conferidas não tratam de divulgar comissão ou preço. As tabelas de honorários são assunto de cada CRECI e não foram conferidas.",
+            "es": "Las normas verificadas no tratan de divulgar comisiones o precios. Las tablas de honorarios son asunto de cada CRECI y no fueron verificadas."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "Código art. 6º X e XVII",
+          "note": {
+            "en": "Promises of results are not named. Advertising in a deceptive way (anunciar capciosamente) and unfair competition with colleagues are forbidden.",
+            "pt": "Promessa de resultado não é citada. Anunciar capciosamente e praticar concorrência desleal com colegas são vedados.",
+            "es": "La promesa de resultados no se menciona. Anunciar de forma capciosa y practicar competencia desleal con colegas están prohibidos."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Res. 458/1995; Res. 1.065/2007 art. 7º",
+          "note": {
+            "en": "A property may be advertised only by a broker with a written brokerage contract, with the CRECI number in the ad. Paid ads and social media are not named; the identification rule covers any kind of advertising.",
+            "pt": "O imóvel só pode ser anunciado por corretor com contrato escrito de intermediação, com o número do CRECI no anúncio. Anúncio pago e redes não são citados; a regra de identificação vale para qualquer tipo de divulgação.",
+            "es": "El inmueble solo puede anunciarlo un corredor con contrato escrito de intermediación, con el número del CRECI en el anuncio. Los anuncios pagos y las redes no se mencionan; la regla de identificación vale para cualquier tipo de divulgación."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The norms checked do not address online reviews.",
+            "pt": "As normas conferidas não tratam de avaliações online.",
+            "es": "Las normas verificadas no tratan de reseñas en línea."
+          }
+        },
+        "content": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Websites and content are not addressed, apart from the identification required in any advertising.",
+            "pt": "Site e conteúdo não são tratados, salvo a identificação exigida em qualquer divulgação.",
+            "es": "El sitio y el contenido no se tratan, salvo la identificación exigida en cualquier divulgación."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "Res. 1.065/2007 arts. 2º, 5º e 7º",
+          "note": {
+            "en": "Every advertisement carries the name followed by the CRECI number, at least 25% of the size of the name, with the letter J for companies. In spoken media the number is said aloud. A trade name requires prior registration with the CRECI.",
+            "pt": "Toda divulgação traz o nome seguido do número do CRECI, com tamanho mínimo de 25% do nome, e a letra J para pessoa jurídica. Na mídia falada o número é dito. Nome de fantasia exige registro prévio no CRECI.",
+            "es": "Toda divulgación lleva el nombre seguido del número del CRECI, con un tamaño mínimo del 25% del nombre, y la letra J para personas jurídicas. En los medios hablados el número se dice en voz alta. El nombre de fantasía exige registro previo en el CRECI."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Property pages, portal listings and ads need the CRECI number, and only properties with a written brokerage contract may be listed.",
+          "pt": "Página de imóvel, anúncio em portal e anúncio pago precisam do número do CRECI, e só entram imóveis com contrato escrito de intermediação.",
+          "es": "Las páginas de inmuebles, los anuncios en portales y los anuncios pagos necesitan el número del CRECI, y solo entran inmuebles con contrato escrito de intermediación."
+        },
+        {
+          "en": "Use the same name and CRECI number on the site, the Business Profile and the portals, which also keeps the business entity consistent for search engines.",
+          "pt": "Use o mesmo nome e número do CRECI no site, no Perfil da Empresa e nos portais, o que também mantém a entidade da empresa consistente para os buscadores.",
+          "es": "Use el mismo nombre y número del CRECI en el sitio, el Perfil de Empresa y los portales, lo que también mantiene la entidad de la empresa consistente para los buscadores."
+        }
+      ]
+    },
+    {
+      "id": "cfmv",
+      "acronym": "CFMV",
+      "name": "Conselho Federal de Medicina Veterinária",
+      "profession": {"en": "Veterinarians and animal scientists", "pt": "Medicina veterinária e zootecnia", "es": "Medicina veterinaria y zootecnia"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-veterinarios/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Resolução CFMV 1.649/2025",
+          "url": "https://manual.cfmv.gov.br/arquivos/resolucao/1649.pdf",
+          "scope": {
+            "en": "advertising in veterinary medicine and animal science, of 13 June 2025, published in the DOU on 18 June 2025 and in force 120 days later.",
+            "pt": "propaganda e publicidade na medicina veterinária e na zootecnia, de 13/06/2025, publicada no DOU em 18/06/2025 e em vigor 120 dias depois.",
+            "es": "propaganda y publicidad en la medicina veterinaria y la zootecnia, del 13/06/2025, publicada en el DOU el 18/06/2025 y vigente 120 días después."
+          }
+        },
+        {
+          "title": "Resolução CFMV 1.675/2025",
+          "url": "https://manual.cfmv.gov.br/arquivos/resolucao/1675.pdf",
+          "scope": {
+            "en": "of 3 November 2025: new wording of art. 14 of the code of ethics, ban on advertising promotional discounts and repeal of the old advertising norm, Res. 780/2004.",
+            "pt": "de 03/11/2025: nova redação do art. 14 do código de ética, vedação de divulgar desconto promocional e revogação da antiga norma de publicidade, a Res. 780/2004.",
+            "es": "del 03/11/2025: nueva redacción del art. 14 del código de ética, prohibición de divulgar descuentos promocionales y derogación de la antigua norma de publicidad, la Res. 780/2004."
+          }
+        },
+        {
+          "title": "Código de Ética do Médico Veterinário (Resolução CFMV 1.138/2016)",
+          "url": "https://manual.cfmv.gov.br/arquivos/resolucao/1138.pdf",
+          "scope": {
+            "en": "code of ethics in force since 9 September 2017. The PDF still shows art. 14 in its old wording.",
+            "pt": "código de ética em vigor desde 09/09/2017. O PDF ainda mostra o art. 14 na redação antiga.",
+            "es": "código de ética vigente desde el 09/09/2017. El PDF todavía muestra el art. 14 con la redacción antigua."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "Res. 1.649/2025 arts. 5º e 6º I e III; Código art. 11 I",
+          "note": {
+            "en": "Allowed with the client's express authorization, without promise of results or sensationalism. A reposted client post counts as the veterinarian's own publication.",
+            "pt": "Permitido com autorização expressa do tutor, sem promessa de resultado nem sensacionalismo. Post de cliente repostado passa a ser publicação do próprio veterinário.",
+            "es": "Permitido con autorización expresa del tutor, sin promesa de resultados ni sensacionalismo. La publicación de un cliente republicada pasa a ser del propio veterinario."
+          }
+        },
+        "before_after": {
+          "status": "conditional",
+          "ref": "Res. 1.649/2025 arts. 6º e 8º; Código art. 11 I; Manual de Publicidade",
+          "note": {
+            "en": "The resolution does not name it. The CFMV advertising manual, which is guidance and not a norm, allows it with the owner's express authorization, an educational purpose, no shocking images and no promise of results.",
+            "pt": "A resolução não cita o tema. O Manual de Publicidade do CFMV, que é orientativo e não norma, permite com autorização expressa do responsável, caráter educativo, sem imagem chocante e sem promessa de resultado.",
+            "es": "La resolución no menciona el tema. El Manual de Publicidad del CFMV, que es orientativo y no norma, lo permite con autorización expresa del responsable, finalidad educativa, sin imágenes impactantes y sin promesa de resultados."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "Res. 1.649/2025 art. 6º V e VI; Código arts. 13, 14 e 15; Res. 1.267/2019 art. 21 VII",
+          "note": {
+            "en": "Prices of surgeries and procedures that need a prior assessment of the animal are forbidden. The manual allows prices of consultations, vaccines and exams in discreet terms. Free services, promotional prices and discounts are forbidden.",
+            "pt": "Valor de cirurgia ou procedimento que exige avaliação prévia do animal é vedado. O manual permite valor de consulta, vacina e exame em termos discretos. Serviço gratuito, valor promocional e desconto são vedados.",
+            "es": "El precio de cirugías o procedimientos que exigen evaluación previa del animal está prohibido. El manual permite precios de consulta, vacuna y examen en términos discretos. Los servicios gratuitos, los precios promocionales y los descuentos están prohibidos."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Res. 1.649/2025 art. 6º III e IV",
+          "note": {
+            "en": "Taking part in advertising of products or services that guarantee results is forbidden, as are treatments without scientific evidence.",
+            "pt": "Participar de publicidade de produto ou serviço que garanta resultado é vedado, assim como tratamento sem comprovação científica.",
+            "es": "Participar en publicidad de productos o servicios que garanticen resultados está prohibido, igual que los tratamientos sin comprobación científica."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Res. 1.649/2025 arts. 2º VIII e IX, 4º e 5º",
+          "note": {
+            "en": "The resolution covers advertising in any medium, social media included, with all its bans and the identification of art. 4º. Paid ads and boosting are not named.",
+            "pt": "A resolução vale para publicidade em qualquer meio, redes sociais incluídas, com todas as vedações e a identificação do art. 4º. Anúncio pago e impulsionamento não são citados.",
+            "es": "La resolución vale para la publicidad en cualquier medio, redes sociales incluidas, con todas sus prohibiciones y la identificación del art. 4º. Los anuncios pagos y el impulso no se mencionan."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Review platforms are not addressed. Reposting praise or criticism makes it the veterinarian's own publication (art. 5º).",
+            "pt": "Plataformas de avaliação não são tratadas. Repostar elogio ou crítica faz dele publicação do próprio veterinário (art. 5º).",
+            "es": "Las plataformas de reseñas no se tratan. Republicar un elogio o una crítica la convierte en publicación del propio veterinario (art. 5º)."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Res. 1.649/2025 art. 7º; Código arts. 27 e 28",
+          "note": {
+            "en": "Articles and information are allowed in elevated and discreet terms, without unfair competition and with conflicts of interest declared. The manual cites a blog post on vaccination without a specific case as an example of what is allowed.",
+            "pt": "Artigos e informações são permitidos em termos elevados e discretos, sem concorrência desleal e com conflito de interesse declarado. O manual cita um post de blog sobre vacinação, sem caso específico, como exemplo do que pode.",
+            "es": "Los artículos y la información se permiten en términos elevados y discretos, sin competencia desleal y con los conflictos de interés declarados. El manual cita una publicación de blog sobre vacunación, sin caso específico, como ejemplo de lo permitido."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "Res. 1.649/2025 art. 4º; Código art. 28 I",
+          "note": {
+            "en": "Ads carry name, profession and CRMV number. Advertising by a veterinary establishment carries the name and registration number of the technical lead.",
+            "pt": "Anúncio traz nome, profissão e número de inscrição no CRMV. A publicidade de estabelecimento veterinário traz o nome e o número de inscrição do responsável técnico.",
+            "es": "El anuncio lleva nombre, profesión y número de inscripción en el CRMV. La publicidad de un establecimiento veterinario lleva el nombre y el número de inscripción del responsable técnico."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Service pages may show the price of a consultation or vaccine, but not of surgeries or procedures that depend on assessment, and never with a discount.",
+          "pt": "Página de serviço pode mostrar o valor da consulta ou da vacina, mas não de cirurgia ou procedimento que depende de avaliação, e nunca com desconto.",
+          "es": "Las páginas de servicio pueden mostrar el precio de la consulta o de la vacuna, pero no de cirugías o procedimientos que dependen de evaluación, y nunca con descuento."
+        },
+        {
+          "en": "The manual asks for the required data on the main page of each profile and in a visible place on the site: the technical lead with the CRMV number in the footer covers it.",
+          "pt": "O manual pede os dados obrigatórios na página principal de cada perfil e em destaque no site: o responsável técnico com o número do CRMV no rodapé resolve.",
+          "es": "El manual pide los datos obligatorios en la página principal de cada perfil y en un lugar destacado del sitio: el responsable técnico con el número del CRMV en el pie lo resuelve."
+        }
+      ]
+    },
+    {
+      "id": "coffito",
+      "acronym": "COFFITO",
+      "name": "Conselho Federal de Fisioterapia e Terapia Ocupacional",
+      "profession": {"en": "Physiotherapists and occupational therapists", "pt": "Fisioterapia e terapia ocupacional", "es": "Fisioterapia y terapia ocupacional"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-fisioterapeutas/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Resolução COFFITO 424/2013 (Código de Ética da Fisioterapia)",
+          "url": "https://www.coffito.gov.br/nsite/?p=3187",
+          "scope": {
+            "en": "code of ethics of physiotherapy, published in the DOU on 1 August 2013. The page on the COFFITO site shows the text with later changes.",
+            "pt": "código de ética da fisioterapia, publicado no DOU em 01/08/2013. A página do COFFITO mostra o texto com as alterações posteriores.",
+            "es": "código de ética de la fisioterapia, publicado en el DOU el 01/08/2013. La página del COFFITO muestra el texto con los cambios posteriores."
+          }
+        },
+        {
+          "title": "Resolução COFFITO 425/2013 (Código de Ética da Terapia Ocupacional)",
+          "url": "https://www.coffito.gov.br/nsite/?p=3188",
+          "scope": {
+            "en": "code of ethics of occupational therapy, with the same advertising rules as Res. 424/2013.",
+            "pt": "código de ética da terapia ocupacional, com as mesmas regras de publicidade da Res. 424/2013.",
+            "es": "código de ética de la terapia ocupacional, con las mismas reglas de publicidad de la Res. 424/2013."
+          }
+        },
+        {
+          "title": "Resolução COFFITO 532/2021",
+          "url": "https://www.coffito.gov.br/nsite/?p=18752",
+          "scope": {
+            "en": "publication of images, texts and audio of patients, with prior informed consent, published in the DOU on 7 July 2021. It changed arts. 10, 15, 32, 41 and 46 of both codes.",
+            "pt": "divulgação de imagens, textos e áudios de pacientes, com termo de consentimento prévio, publicada no DOU em 07/07/2021. Alterou os arts. 10, 15, 32, 41 e 46 dos dois códigos.",
+            "es": "divulgación de imágenes, textos y audios de pacientes, con consentimiento informado previo, publicada en el DOU el 07/07/2021. Cambió los arts. 10, 15, 32, 41 y 46 de los dos códigos."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "conditional",
+          "ref": "Res. 424/2013 art. 10 V; Res. 532/2021 arts. 1º a 4º",
+          "note": {
+            "en": "Publishing statements, images, audio or thank-you letters from patients for self-promotion is forbidden unless the patient expressly authorizes it, with prior informed consent and authentic content.",
+            "pt": "Divulgar declaração, imagem, áudio ou carta de agradecimento de paciente para autopromoção é vedado, salvo autorização expressa do paciente, com termo de consentimento prévio e conteúdo autêntico.",
+            "es": "Divulgar declaraciones, imágenes, audios o cartas de agradecimiento de pacientes para autopromoción está prohibido, salvo autorización expresa del paciente, con consentimiento informado previo y contenido auténtico."
+          }
+        },
+        "before_after": {
+          "status": "conditional",
+          "ref": "Res. 424/2013 art. 15 V e parágrafo único",
+          "note": {
+            "en": "Photos comparing the condition before and after treatment are allowed with the patient's formal prior authorization, without identification, with dignity and authentic images, even for commercial purposes.",
+            "pt": "Fotos que comparam o quadro antes e depois do tratamento são permitidas com autorização formal prévia do paciente, sem identificação, com dignidade e imagem autêntica, inclusive para finalidade comercial.",
+            "es": "Las fotos que comparan el cuadro antes y después del tratamiento se permiten con autorización formal previa del paciente, sin identificación, con dignidad e imágenes auténticas, incluso con finalidad comercial."
+          }
+        },
+        "prices": {
+          "status": "conditional",
+          "ref": "Res. 424/2013 arts. 9º VI e 40 I",
+          "note": {
+            "en": "Posting fees outside the place of care, or publishing them in a way that harms the dignity of the profession or is unfair competition, is forbidden. The code does not say whether this covers prices on websites and social media, and does not name promotions or free services.",
+            "pt": "Afixar honorário fora do local da assistência, ou divulgá-lo de forma incompatível com a dignidade da profissão ou desleal, é vedado. O código não diz se isso alcança preço em site e redes, e não cita promoção nem gratuidade.",
+            "es": "Exhibir honorarios fuera del lugar de atención, o divulgarlos de forma incompatible con la dignidad de la profesión o desleal, está prohibido. El código no dice si eso alcanza precios en sitios y redes, y no menciona promociones ni gratuidad."
+          }
+        },
+        "guarantee": {
+          "status": "forbidden",
+          "ref": "Res. 424/2013 arts. 15 III e 46; Res. 532/2021 art. 3º",
+          "note": {
+            "en": "Promising an infallible result or an unproven therapy is forbidden, as are sensationalist expressions.",
+            "pt": "Prometer resultado infalível ou terapia sem eficácia comprovada é vedado, assim como expressões sensacionalistas.",
+            "es": "Prometer resultados infalibles o terapias sin eficacia comprobada está prohibido, igual que las expresiones sensacionalistas."
+          }
+        },
+        "paid_ads": {
+          "status": "conditional",
+          "ref": "Res. 424/2013 arts. 46 a 48 e 51",
+          "note": {
+            "en": "Services may be promoted in any medium, internet included, with accuracy and dignity. Paid ads and boosting are not named.",
+            "pt": "Os serviços podem ser divulgados em qualquer meio, internet incluída, com exatidão e dignidade. Anúncio pago e impulsionamento não são citados.",
+            "es": "Los servicios pueden divulgarse en cualquier medio, internet incluida, con exactitud y dignidad. Los anuncios pagos y el impulso no se mencionan."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "Review platforms are not addressed. Republishing a review for self-promotion is close to the rule on thank-you letters (art. 10 V), in this list's reading.",
+            "pt": "Plataformas de avaliação não são tratadas. Republicar avaliação para autopromoção se aproxima da regra da carta de agradecimento (art. 10 V), na leitura desta lista.",
+            "es": "Las plataformas de reseñas no se tratan. Republicar una reseña para autopromoción se acerca a la regla de las cartas de agradecimiento (art. 10 V), según la lectura de esta lista."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Res. 424/2013 arts. 15 II, 48, 51 e 52",
+          "note": {
+            "en": "Texts, images and videos with guidance to patients follow the code. Ads may list recognized specialties, stricto sensu titles, contact data, facilities, equipment and treatment methods. The professional answers for technical errors in articles and interviews.",
+            "pt": "Textos, imagens e vídeos com orientação ao paciente seguem o código. O anúncio pode listar especialidades reconhecidas, titulação stricto sensu, contatos, instalações, equipamentos e métodos de tratamento. O profissional responde por impropriedade técnica em artigo e entrevista.",
+            "es": "Los textos, imágenes y videos con orientación al paciente siguen el código. El anuncio puede listar especialidades reconocidas, titulación stricto sensu, contactos, instalaciones, equipos y métodos de tratamiento. El profesional responde por errores técnicos en artículos y entrevistas."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "Res. 424/2013 art. 48; Res. 532/2021 art. 4º",
+          "note": {
+            "en": "Ads, signs and online publications carry the professional's name, the profession and the CREFITO registration number. Every published image, text or audio also carries the date.",
+            "pt": "Anúncio, placa e publicação eletrônica trazem o nome do profissional, a profissão e o número de inscrição no CREFITO. Toda imagem, texto ou áudio publicado traz também a data.",
+            "es": "Los anuncios, letreros y publicaciones en línea llevan el nombre del profesional, la profesión y el número de inscripción en el CREFITO. Toda imagen, texto o audio publicado lleva también la fecha."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Treatment pages with before and after photos need the patient's signed consent form. COFFITO publishes a model form on the page of Res. 532/2021.",
+          "pt": "Página de tratamento com foto de antes e depois precisa do termo de consentimento assinado pelo paciente. O COFFITO publica um modelo de termo na página da Res. 532/2021.",
+          "es": "Las páginas de tratamiento con fotos de antes y después necesitan el formulario de consentimiento firmado por el paciente. El COFFITO publica un modelo en la página de la Res. 532/2021."
+        },
+        {
+          "en": "Arts. 37 and 39 of both codes were repealed to comply with a CADE decision, so older guides that cite them are out of date.",
+          "pt": "Os arts. 37 e 39 dos dois códigos foram revogados em cumprimento a uma decisão do CADE, então guias antigos que os citam estão desatualizados.",
+          "es": "Los arts. 37 y 39 de los dos códigos fueron derogados en cumplimiento de una decisión del CADE, así que las guías antiguas que los citan están desactualizadas."
+        }
+      ]
+    },
+    {
+      "id": "confea",
+      "acronym": "CONFEA",
+      "name": "Conselho Federal de Engenharia e Agronomia",
+      "profession": {"en": "Engineers and agronomists", "pt": "Engenharia e agronomia", "es": "Ingeniería y agronomía"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-engenheiros/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética Profissional (Resolução Confea 1.002/2002)",
+          "url": "https://normativos.confea.org.br/Ementas/Visualizar?id=542",
+          "scope": {
+            "en": "code of ethics in force since 1 August 2003. It mentions advertising only in art. 9º III c.",
+            "pt": "código de ética em vigor desde 01/08/2003. Cita publicidade só no art. 9º III c.",
+            "es": "código de ética vigente desde el 01/08/2003. Menciona la publicidad solo en el art. 9º III c."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code does not address testimonials.",
+            "pt": "O código não trata de depoimentos.",
+            "es": "El código no trata de testimonios."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "Código art. 9º III b",
+          "note": {
+            "en": "Not addressed. The code asks for professional secrecy in the client's interest, which matters when showing a client's work.",
+            "pt": "Não tratado. O código pede o sigilo profissional do interesse do cliente, o que pesa ao mostrar obra de cliente.",
+            "es": "No tratado. El código pide el secreto profesional en interés del cliente, lo que pesa al mostrar obras de clientes."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "Código art. 10 III b",
+          "note": {
+            "en": "Publishing prices is not addressed. The code forbids fee proposals with vile or extortionate values.",
+            "pt": "Divulgar preço não é tratado. O código veda proposta de honorários com valores vis ou extorsivos.",
+            "es": "Divulgar precios no se trata. El código prohíbe propuestas de honorarios con valores viles o extorsivos."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "Código arts. 9º III c e 10 III c",
+          "note": {
+            "en": "There is no rule on promising results. The code requires accurate, precise and objective information in advertising and forbids misleading devices to win contracts.",
+            "pt": "Não há regra sobre promessa de resultado. O código exige informação certa, precisa e objetiva na publicidade e veda artifícios enganosos para conquistar contratos.",
+            "es": "No hay regla sobre promesa de resultados. El código exige información cierta, precisa y objetiva en la publicidad y prohíbe artificios engañosos para conquistar contratos."
+          }
+        },
+        "paid_ads": {
+          "status": "silent",
+          "ref": "Código art. 9º III c",
+          "note": {
+            "en": "Paid ads and social media are not addressed. The duty of accurate information in advertising applies to any medium.",
+            "pt": "Anúncio pago e redes não são tratados. O dever de informação certa na publicidade vale para qualquer meio.",
+            "es": "Los anuncios pagos y las redes no se tratan. El deber de información cierta en la publicidad vale para cualquier medio."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code does not address online reviews.",
+            "pt": "O código não trata de avaliações online.",
+            "es": "El código no trata de reseñas en línea."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Código art. 9º I d e III c",
+          "note": {
+            "en": "Spreading scientific and technological knowledge of the profession is a duty in the code, with accurate and objective information.",
+            "pt": "Divulgar conhecimento científico e tecnológico da profissão é um dever no código, com informação certa e objetiva.",
+            "es": "Divulgar conocimiento científico y tecnológico de la profesión es un deber en el código, con información cierta y objetiva."
+          }
+        },
+        "registration": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code does not require the registration number in advertising. Requirements for job site signs come from Law 5,194/1966 and Res. Confea 407/1996, which this list did not check.",
+            "pt": "O código não exige o número de registro na publicidade. As exigências de placa de obra vêm da Lei 5.194/1966 e da Res. Confea 407/1996, que esta lista não conferiu.",
+            "es": "El código no exige el número de registro en la publicidad. Las exigencias de carteles de obra vienen de la Ley 5.194/1966 y de la Res. Confea 407/1996, que esta lista no verificó."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "The code leaves room for testimonials, project photos and prices, as long as the information is accurate. Ask clients before showing their projects.",
+          "pt": "O código deixa espaço para depoimentos, fotos de projeto e preço, desde que a informação seja correta. Peça autorização ao cliente antes de mostrar o projeto dele.",
+          "es": "El código deja espacio para testimonios, fotos de proyectos y precios, siempre que la información sea correcta. Pida autorización al cliente antes de mostrar su proyecto."
+        },
+        {
+          "en": "Even without a requirement in the code, showing the professional's name and CREA number on the site and profiles helps search engines and clients confirm who is responsible.",
+          "pt": "Mesmo sem exigência no código, mostrar o nome e o número do CREA no site e nos perfis ajuda buscadores e clientes a confirmar quem é o responsável.",
+          "es": "Aun sin exigencia en el código, mostrar el nombre y el número del CREA en el sitio y los perfiles ayuda a buscadores y clientes a confirmar quién es el responsable."
+        }
+      ]
+    },
+    {
+      "id": "cau",
+      "acronym": "CAU/BR",
+      "name": "Conselho de Arquitetura e Urbanismo do Brasil",
+      "profession": {"en": "Architects and urban planners", "pt": "Arquitetura e urbanismo", "es": "Arquitectura y urbanismo"},
+      "learn_more": "https://lucasferrazseo.com/segmentos/marketing-digital-para-arquitetos/",
+      "checked": "2026-12-18",
+      "norms": [
+        {
+          "title": "Código de Ética e Disciplina (Resolução CAU/BR 52/2013)",
+          "url": "https://transparencia.caubr.gov.br/resolucao52/",
+          "scope": {
+            "en": "code of ethics of 6 September 2013, with no repeal mark on the CAU/BR portal.",
+            "pt": "código de ética de 06/09/2013, sem marca de revogação no portal do CAU/BR.",
+            "es": "código de ética del 06/09/2013, sin marca de derogación en el portal del CAU/BR."
+          }
+        },
+        {
+          "title": "Resolução CAU/BR 198/2020, art. 39",
+          "url": "https://transparencia.caubr.gov.br/resolucao198/",
+          "scope": {
+            "en": "inspection of professional practice and infractions, including infractions in advertising pieces, online too.",
+            "pt": "fiscalização do exercício profissional e infrações, inclusive em peça publicitária, também on-line.",
+            "es": "fiscalización del ejercicio profesional e infracciones, incluso en piezas publicitarias, también en línea."
+          }
+        }
+      ],
+      "rules": {
+        "testimonials": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code does not address testimonials.",
+            "pt": "O código não trata de depoimentos.",
+            "es": "El código no trata de testimonios."
+          }
+        },
+        "before_after": {
+          "status": "silent",
+          "ref": "Código 3.2.9 e 5.2.12",
+          "note": {
+            "en": "Not addressed. What the code requires when showing a project is correct authorship and co-authorship credit.",
+            "pt": "Não tratado. O que o código exige ao mostrar um projeto é o crédito correto de autoria e coautoria.",
+            "es": "No tratado. Lo que el código exige al mostrar un proyecto es el crédito correcto de autoría y coautoría."
+          }
+        },
+        "prices": {
+          "status": "silent",
+          "ref": "Código 5.2.2 e 5.2.3",
+          "note": {
+            "en": "Publishing prices is not addressed. The code says fees are set only when the architect is asked to offer services, and forbids incentives in exchange for referrals. Whether that reaches a price table on a website was not confirmed.",
+            "pt": "Divulgar preço não é tratado. O código diz que os honorários são estipulados só quando o arquiteto é solicitado a oferecer serviços, e veda incentivo em troca de indicação. Se isso alcança tabela de preço no site não foi confirmado.",
+            "es": "Divulgar precios no se trata. El código dice que los honorarios se fijan solo cuando se solicita al arquitecto que ofrezca servicios, y prohíbe incentivos a cambio de recomendaciones. Si eso alcanza una tabla de precios en el sitio no fue confirmado."
+          }
+        },
+        "guarantee": {
+          "status": "silent",
+          "ref": "Código 3.2.3, 3.2.8 e 3.2.9",
+          "note": {
+            "en": "There is no rule on promising results. The code requires truthful information when promoting work and forbids being represented in a false or misleading way.",
+            "pt": "Não há regra sobre promessa de resultado. O código exige veracidade ao divulgar o trabalho e veda ser representado de modo falso ou enganoso.",
+            "es": "No hay regla sobre promesa de resultados. El código exige veracidad al divulgar el trabajo y prohíbe ser representado de modo falso o engañoso."
+          }
+        },
+        "paid_ads": {
+          "status": "silent",
+          "ref": "Código 3.2.8",
+          "note": {
+            "en": "Paid ads and boosting are not addressed. The duty of truthfulness covers any form of promotion.",
+            "pt": "Anúncio pago e impulsionamento não são tratados. O dever de veracidade vale para qualquer forma de divulgação.",
+            "es": "Los anuncios pagos y el impulso no se tratan. El deber de veracidad vale para cualquier forma de divulgación."
+          }
+        },
+        "reviews": {
+          "status": "silent",
+          "ref": "n/a",
+          "note": {
+            "en": "The code does not address online reviews.",
+            "pt": "O código não trata de avaliações online.",
+            "es": "El código no trata de reseñas en línea."
+          }
+        },
+        "content": {
+          "status": "conditional",
+          "ref": "Código 2.3.5 e 3.2.8; Res. 198/2020 art. 39 XI",
+          "note": {
+            "en": "Promoting architecture is a duty in the code, with truthful information. An advertising piece with information that does not match the technical responsibility record or the registered activities is an infraction.",
+            "pt": "Promover a arquitetura é um dever no código, com informação verdadeira. Peça publicitária com informação em desacordo com o registro de responsabilidade técnica ou com as atividades registradas é infração.",
+            "es": "Promover la arquitectura es un deber en el código, con información verdadera. Una pieza publicitaria con información que no coincide con el registro de responsabilidad técnica o con las actividades registradas es una infracción."
+          }
+        },
+        "registration": {
+          "status": "required",
+          "ref": "Res. 198/2020 art. 39 XII",
+          "note": {
+            "en": "Leaving out the name of the architect technically responsible for the project, work or service shown in an advertising piece, online too, is an infraction. A registration number in advertising was not confirmed as a requirement.",
+            "pt": "Omitir o nome do arquiteto tecnicamente responsável pelo projeto, obra ou serviço divulgado em peça publicitária, inclusive on-line, é infração. O número de registro na publicidade não foi confirmado como exigência.",
+            "es": "Omitir el nombre del arquitecto técnicamente responsable del proyecto, obra o servicio divulgado en una pieza publicitaria, también en línea, es una infracción. El número de registro en la publicidad no fue confirmado como exigencia."
+          }
+        }
+      },
+      "seo_notes": [
+        {
+          "en": "Portfolio pages should name the responsible architect and the co-authors of each project, which also gives search engines and AI a clear author for the work.",
+          "pt": "Página de portfólio deve nomear o arquiteto responsável e os coautores de cada projeto, o que também dá a buscadores e IAs um autor claro para a obra.",
+          "es": "Las páginas de portafolio deben nombrar al arquitecto responsable y a los coautores de cada proyecto, lo que también da a buscadores e IA un autor claro para la obra."
+        },
+        {
+          "en": "Services listed on the site should match the activities registered with the CAU.",
+          "pt": "Os serviços listados no site devem bater com as atividades registradas no CAU.",
+          "es": "Los servicios listados en el sitio deben coincidir con las actividades registradas en el CAU."
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {"name": "OAB, Provimento 236/2026", "reason": {
+      "en": "Appeared in a search result, but the official page returned an error when checked. It was not possible to see whether it touches advertising.",
+      "pt": "Apareceu em resultado de busca, mas a página oficial deu erro na conferência. Não foi possível ver se mexe na publicidade.",
+      "es": "Apareció en un resultado de búsqueda, pero la página oficial dio error en la verificación. No fue posible ver si afecta la publicidad."}},
+    {"name": "CFO, Resolução CFO-SEC-286/2026", "reason": {
+      "en": "Cited in search results as a rule on courses involving patients. The official text was not opened.",
+      "pt": "Citada em resultado de busca como regra sobre cursos com pacientes. O texto oficial não foi aberto.",
+      "es": "Citada en resultados de búsqueda como regla sobre cursos con pacientes. El texto oficial no se abrió."}},
+    {"name": "CFP, Resolução CFP 9/2024", "reason": {
+      "en": "Rule on psychological services through digital technologies. Whether it has advertising rules was not confirmed in the official text.",
+      "pt": "Norma sobre serviços psicológicos por tecnologias digitais. Não foi confirmado no texto oficial se ela traz regra de publicidade.",
+      "es": "Norma sobre servicios psicológicos por tecnologías digitales. No se confirmó en el texto oficial si trae reglas de publicidad."}},
+    {"name": "CFC, Resolução CFC 803/1996", "reason": {
+      "en": "Former code of ethics of accountants, replaced by NBC PG 01 on 1 June 2019. Rules still cited in guides, such as the ban on vile prices, came from it.",
+      "pt": "Antigo código de ética do contador, substituído pela NBC PG 01 em 01/06/2019. Regras ainda citadas em guias, como a vedação de preço aviltado, vinham dela.",
+      "es": "Antiguo código de ética del contador, sustituido por la NBC PG 01 el 01/06/2019. Reglas todavía citadas en guías, como la prohibición de precios viles, venían de ella."}},
+    {"name": "CFMV, Resolução CFMV 780/2004", "reason": {
+      "en": "Former advertising norm of veterinary medicine, repealed by Res. CFMV 1.675/2025.",
+      "pt": "Antiga norma de publicidade da medicina veterinária, revogada pela Res. CFMV 1.675/2025.",
+      "es": "Antigua norma de publicidad de la medicina veterinaria, derogada por la Res. CFMV 1.675/2025."}},
+    {"name": "COFFITO, Resolução COFFITO 391/2011", "reason": {
+      "en": "Rule on advertising on websites. Whether it is still in force was not confirmed in the official source.",
+      "pt": "Norma sobre propaganda em sites. Não foi confirmado na fonte oficial se segue em vigor.",
+      "es": "Norma sobre propaganda en sitios web. No se confirmó en la fuente oficial si sigue vigente."}},
+    {"name": "CONFEA, Lei 5.194/1966 e Resolução Confea 407/1996", "reason": {
+      "en": "Rules on job site signs and identification of the professional. The texts did not open when checked.",
+      "pt": "Regras de placa de obra e identificação do profissional. Os textos não abriram na conferência.",
+      "es": "Reglas de carteles de obra e identificación del profesional. Los textos no se abrieron en la verificación."}},
+    {"name": "CAU/BR, Lei 12.378/2010 art. 14", "reason": {
+      "en": "Cited as requiring the names of authors in advertising pieces. The text was not opened in an official source.",
+      "pt": "Citada como exigência do nome dos autores em peças publicitárias. O texto não foi aberto em fonte oficial.",
+      "es": "Citada como exigencia del nombre de los autores en piezas publicitarias. El texto no se abrió en una fuente oficial."}},
+    {"name": "CFF, COFEN, CFBM e CONFEF", "reason": {
+      "en": "Pharmacy, nursing, biomedicine and physical education councils were not researched in this version.",
+      "pt": "Os conselhos de farmácia, enfermagem, biomedicina e educação física não foram pesquisados nesta versão.",
+      "es": "Los consejos de farmacia, enfermería, biomedicina y educación física no fueron investigados en esta versión."}}
+  ]
+}
