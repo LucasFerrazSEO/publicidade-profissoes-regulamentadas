@@ -13,7 +13,7 @@ depoimentos, antes e depois, preço, promessa de resultado, anúncio pago,
 avaliações online, conteúdo e número de registro, o artigo que sustenta
 cada resposta, notas práticas para SEO e a data da conferência.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, com conteúdo sob CC BY 4.0 e código sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 > **Isto não é consultoria jurídica.** É um resumo das normas, feito para
 > o trabalho de marketing ficar dentro delas. Leia a própria norma antes
@@ -32,7 +32,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Superfícies relacionadas | Busca do Google, Google Ads, Perfil da Empresa no Google, avaliações do Google Maps, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitações | Normas mudam e os conselhos regionais as interpretam. Não é consultoria jurídica. Veja [Limitações](#limitações) |
 | Licença | Conteúdo CC BY 4.0, código MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO com sede em Belo Horizonte, que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`), ids estáveis como `oab` ou `cfm` |
 
 ## Sumário
@@ -175,7 +175,7 @@ profissão da lista:
 - No Perfil da Empresa no Google, mantenha as postagens sóbrias e sem oferta. Ao responder uma avaliação, não confirme detalhes do caso, por causa do sigilo profissional.
 - Sites de ranking e prêmio que cobram pela vaga são vedados pelo art. 5º §1º, o que também os tira da lista de táticas de link building.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-advogados/>
+Conferido em: 2026-12-18.
 <!-- END:council-oab -->
 
 ### CFM
@@ -203,7 +203,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Coloque nome, CRM e RQE no rodapé do site e na página principal de cada perfil, o que também ajuda os buscadores a confirmar a entidade profissional.
 - Página de tratamento com antes e depois precisa dos elementos educativos do art. 14. Listas como melhor médico ou médico do ano são vedadas (art. 11 XIII).
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-medicos/>
+Conferido em: 2026-12-18.
 <!-- END:council-cfm -->
 
 ### CFO
@@ -232,7 +232,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Deixe preço e a palavra promoção fora do title, da meta description, dos anúncios e das postagens do Perfil da Empresa.
 - O CFO criou em 2025 um grupo para revisar o capítulo de publicidade (Decisão CFO 05/2025). Confira a norma de novo antes de uma campanha.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-dentistas/>
+Conferido em: 2026-12-18.
 <!-- END:council-cfo -->
 
 ### CFP
@@ -260,7 +260,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Páginas por abordagem ou demanda (TCC, ansiedade, casal) funcionam como informação. Evite promessas como superar a ansiedade em um número certo de sessões.
 - Mostre nome completo e CRP em todas as páginas e perfis, do mesmo jeito em todos, o que também mantém a entidade profissional consistente para os buscadores.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-psicologos/>
+Conferido em: 2026-12-18.
 <!-- END:council-cfp -->
 
 ### CFN
@@ -288,7 +288,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Receitas e conteúdos que mostram marca de produto pedem cuidado: divulgar marca é vedado, e usar embalagem em educação alimentar exige mais de uma marca (art. 59).
 - Planeje uma revisão do site para 23/01/2027, quando o código novo deve entrar em vigor, principalmente se a ideia for publicar preço.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-nutricionistas/>
+Conferido em: 2026-12-18.
 <!-- END:council-cfn -->
 
 ### CFC
@@ -314,7 +314,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - O código deixa espaço para página de serviço com preço, desde que o tom seja informativo e nada iluda. Evite superlativos como a melhor contabilidade em títulos e anúncios.
 - Guias que citam preço aviltado ou vedação de captar clientela se baseiam na Res. 803/1996, que não está mais em vigor.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-contadores/>
+Conferido em: 2026-12-18.
 <!-- END:council-cfc -->
 
 ### COFECI
@@ -342,7 +342,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Página de imóvel, anúncio em portal e anúncio pago precisam do número do CRECI, e só entram imóveis com contrato escrito de intermediação.
 - Use o mesmo nome e número do CRECI no site, no Perfil da Empresa e nos portais, o que também mantém a entidade da empresa consistente para os buscadores.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-imobiliarias/>
+Conferido em: 2026-12-18.
 <!-- END:council-cofeci -->
 
 ### CFMV
@@ -370,7 +370,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Página de serviço pode mostrar o valor da consulta ou da vacina, mas não de cirurgia ou procedimento que depende de avaliação, e nunca com desconto.
 - O manual pede os dados obrigatórios na página principal de cada perfil e em destaque no site: o responsável técnico com o número do CRMV no rodapé resolve.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-veterinarios/>
+Conferido em: 2026-12-18.
 <!-- END:council-cfmv -->
 
 ### COFFITO
@@ -398,7 +398,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Página de tratamento com foto de antes e depois precisa do termo de consentimento assinado pelo paciente. O COFFITO publica um modelo de termo na página da Res. 532/2021.
 - Os arts. 37 e 39 dos dois códigos foram revogados em cumprimento a uma decisão do CADE, então guias antigos que os citam estão desatualizados.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-fisioterapeutas/>
+Conferido em: 2026-12-18.
 <!-- END:council-coffito -->
 
 ### CONFEA
@@ -424,7 +424,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - O código deixa espaço para depoimentos, fotos de projeto e preço, desde que a informação seja correta. Peça autorização ao cliente antes de mostrar o projeto dele.
 - Mesmo sem exigência no código, mostrar o nome e o número do CREA no site e nos perfis ajuda buscadores e clientes a confirmar quem é o responsável.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-engenheiros/>
+Conferido em: 2026-12-18.
 <!-- END:council-confea -->
 
 ### CAU/BR
@@ -451,7 +451,7 @@ Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/mark
 - Página de portfólio deve nomear o arquiteto responsável e os coautores de cada projeto, o que também dá a buscadores e IAs um autor claro para a obra.
 - Os serviços listados no site devem bater com as atividades registradas no CAU.
 
-Conferido em: 2026-12-18. Saiba mais: <https://lucasferrazseo.com/segmentos/marketing-digital-para-arquitetos/>
+Conferido em: 2026-12-18.
 <!-- END:council-cau -->
 
 ## Avaliados e deixados de fora
@@ -554,7 +554,6 @@ Outros repositórios abertos do mesmo autor:
 - [publicidade-setores-regulados](https://github.com/LucasFerrazSEO/publicidade-setores-regulados): a lista irmã para os setores regulados (ANVISA, CONAR, bebidas alcoólicas, tabaco, apostas, CVM, Banco Central, SUSEP e ANS), com os mesmos temas e a mesma tabela.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): diretórios brasileiros para SEO local e citações de NAP, com os cadastros oficiais dos conselhos profissionais.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): modelos de JSON-LD para empresas de serviço brasileiras: clínicas, advocacia, contabilidade, imobiliárias e mais.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): categorias do Perfil da Empresa no Google em inglês, português e espanhol.
 - [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 checklists verificáveis para criar e manter sites, cada item com fonte primária.
 
 ## Como contribuir

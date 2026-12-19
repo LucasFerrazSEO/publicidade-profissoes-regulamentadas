@@ -13,7 +13,7 @@ testimonials, before and after images, prices, promises of results, paid
 ads, online reviews, content and the registration number, the article
 behind each answer, practical notes for SEO and the date of the check.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, with content under CC BY 4.0 and code under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 > **This is not legal advice.** It is a summary of the norms, written to
 > help marketing work stay inside them. Read the norm itself before
@@ -32,7 +32,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Related surfaces | Google Search, Google Ads, Google Business Profile, Google Maps reviews, Instagram, AI Overviews, AI Mode, ChatGPT, Gemini |
 | Limitations | Norms change and regional councils interpret them. Not legal advice. See [Limitations](#limitations) |
 | License | Content CC BY 4.0, code MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`), stable ids such as `oab` or `cfm` |
 
 ## Contents
@@ -175,7 +175,7 @@ profession in the list:
 - In the Google Business Profile, keep posts sober and without offers. When replying to a review, do not confirm details of the case, because of professional secrecy.
 - Ranking and award sites that charge for a place are forbidden by art. 5º §1º, which also rules them out as a link building tactic.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-advogados/>
+Checked on: 2026-12-18.
 <!-- END:council-oab -->
 
 ### CFM
@@ -203,7 +203,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Put name, CRM and RQE in the site's footer and on the main page of each profile, which also helps search engines confirm the professional entity.
 - Treatment pages with before and after images need the educational elements of art. 14. Lists such as best doctor or doctor of the year are forbidden (art. 11 XIII).
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-medicos/>
+Checked on: 2026-12-18.
 <!-- END:council-cfm -->
 
 ### CFO
@@ -232,7 +232,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Keep prices and the word promoção out of title tags, meta descriptions, ads and Business Profile posts.
 - The CFO set up a group in 2025 to revise the advertising chapter (Decisão CFO 05/2025). Check the norm again before a campaign.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-dentistas/>
+Checked on: 2026-12-18.
 <!-- END:council-cfo -->
 
 ### CFP
@@ -260,7 +260,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Pages by approach or demand (CBT, anxiety, couples) work as information. Avoid promises such as overcoming anxiety in a set number of sessions.
 - Show full name and CRP on every page and profile, the same way in all of them, which also keeps the professional entity consistent for search engines.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-psicologos/>
+Checked on: 2026-12-18.
 <!-- END:council-cfp -->
 
 ### CFN
@@ -288,7 +288,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Recipes and content that show product brands need care: promoting brands is forbidden, and using packaging in food education requires more than one brand (art. 59).
 - Plan a review of the site for 23 January 2027, when the new code is expected to take effect, especially if prices are going to be published.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-nutricionistas/>
+Checked on: 2026-12-18.
 <!-- END:council-cfn -->
 
 ### CFC
@@ -314,7 +314,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - The code leaves room for service pages with prices, as long as the tone is informative and nothing misleads. Avoid superlatives such as the best accounting firm in titles and ads.
 - Guides that cite vile prices or a ban on attracting clients are based on Res. 803/1996, which is no longer in force.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-contadores/>
+Checked on: 2026-12-18.
 <!-- END:council-cfc -->
 
 ### COFECI
@@ -342,7 +342,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Property pages, portal listings and ads need the CRECI number, and only properties with a written brokerage contract may be listed.
 - Use the same name and CRECI number on the site, the Business Profile and the portals, which also keeps the business entity consistent for search engines.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-imobiliarias/>
+Checked on: 2026-12-18.
 <!-- END:council-cofeci -->
 
 ### CFMV
@@ -370,7 +370,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Service pages may show the price of a consultation or vaccine, but not of surgeries or procedures that depend on assessment, and never with a discount.
 - The manual asks for the required data on the main page of each profile and in a visible place on the site: the technical lead with the CRMV number in the footer covers it.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-veterinarios/>
+Checked on: 2026-12-18.
 <!-- END:council-cfmv -->
 
 ### COFFITO
@@ -398,7 +398,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Treatment pages with before and after photos need the patient's signed consent form. COFFITO publishes a model form on the page of Res. 532/2021.
 - Arts. 37 and 39 of both codes were repealed to comply with a CADE decision, so older guides that cite them are out of date.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-fisioterapeutas/>
+Checked on: 2026-12-18.
 <!-- END:council-coffito -->
 
 ### CONFEA
@@ -424,7 +424,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - The code leaves room for testimonials, project photos and prices, as long as the information is accurate. Ask clients before showing their projects.
 - Even without a requirement in the code, showing the professional's name and CREA number on the site and profiles helps search engines and clients confirm who is responsible.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-engenheiros/>
+Checked on: 2026-12-18.
 <!-- END:council-confea -->
 
 ### CAU/BR
@@ -451,7 +451,7 @@ Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazs
 - Portfolio pages should name the responsible architect and the co-authors of each project, which also gives search engines and AI a clear author for the work.
 - Services listed on the site should match the activities registered with the CAU.
 
-Checked on: 2026-12-18. Learn more (Brazilian Portuguese): <https://lucasferrazseo.com/segmentos/marketing-digital-para-arquitetos/>
+Checked on: 2026-12-18.
 <!-- END:council-cau -->
 
 ## Evaluated and left out
@@ -555,7 +555,6 @@ Other open source repositories by the same author:
 - [publicidade-setores-regulados](https://github.com/LucasFerrazSEO/publicidade-setores-regulados): the sister list for regulated sectors (ANVISA, CONAR, alcoholic beverages, tobacco, betting, CVM, Banco Central, SUSEP and ANS), with the same topics and table.
 - [diretorios-seo-local](https://github.com/LucasFerrazSEO/diretorios-seo-local): Brazilian business directories for local SEO and NAP citations, with the professional councils' official records.
 - [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br): JSON-LD templates for Brazilian service businesses: clinics, law, accounting, real estate and more.
-- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): Google Business Profile categories in English, Portuguese and Spanish.
 - [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 verifiable checklists for building and running websites, each item linked to primary documentation.
 
 ## Contributing

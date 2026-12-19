@@ -6,6 +6,13 @@ All notable changes to this project are documented here. The format follows
 fixes, minor for new councils, topics or a council's new norm, major for
 changed ids, topics or file formats.
 
+## [Unreleased]
+
+### Removed
+
+- The link to the author's agency at the end of each council. The official links of
+  each norm are unchanged.
+
 ## [1.0.0] - 2026-12-18
 
 ### Added
